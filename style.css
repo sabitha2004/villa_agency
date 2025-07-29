@@ -17,13 +17,12 @@
       content: "";
       position: absolute;
       top: 0; left: 0; right: 0; bottom: 0;
-      background: rgba(0,0,0,0.6); /* dark overlay */
     }
     .video-content {
       position: relative;
       z-index: 2;
       text-align: center;
-      top: 30%;
+      bottom: 20%;
     }
     .video-frame {
       position: absolute;
@@ -40,7 +39,7 @@
       top: 50%;
       left: 50%;
       transform: translate(-50%, -50%);
-      background: rgba(220, 53, 69, 0.9); /* Bootstrap red */
+      background: rgba(220, 53, 69, 0.9);
       width: 70px;
       height: 70px;
       border-radius: 50%;
