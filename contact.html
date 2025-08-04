@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Villa Agency</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg fs-bold fs-5">
+        <div class="container-fluid">
+            <a class="navbar-brand p-4" href="#">
+                <h1>Villa</h1>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav d-flex gap-4">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="properties.html">Properties</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="propertydetails.html">Property Details</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#"
+                            class="d-inline-flex align-items-center rounded-pill overflow-hidden text-decoration-none"
+                            style="background-color:#212529; max-width: fit-content;">
+                            <span class="bg-danger d-flex justify-content-center align-items-center"
+                                style="width:40px; height:40px; border-radius:50%;">
+                                <i class="bi bi-calendar-event text-white"></i>
+                            </span>
+                            <span class="text-white fw-semibold px-3" style="white-space: nowrap;">
+                                Schedule a Visit
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-4">
+        <div class="text-center position-relative">
+            <img src="images/page-heading-bg.jpg" class="img-fluid rounded shadow w-100" alt="Page Heading Background">
+
+            <p class="position-absolute top-50 start-50 translate-middle fw-bold fs-3 text-light">
+                Home / Contact
+            </p>
+        </div>
+
+
+         <section class="contact-section py-5" id="Contact">
+            <div class="container">
+                <div class="text-center text-white mb-5">
+                    <span class="text-danger fw-bold">| CONTACT US</span>
+                    <h2 class="fw-bold mt-2 text-dark">Get In Touch With <br> Our Agents</h2>
+                </div>
+
+                <div class="row justify-content-center g-4">
+                    <div class="col-lg-6">
+                        <div class="bg-white shadow rounded p-2">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3587.6742737461524!2d-80.12222788548753!3d25.939724983563043!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9ac8c0d4c0b0b%3A0xe3db6c1c1b27c8f2!2sSunny%20Isles%20Beach!5e0!3m2!1sen!2sus!4v1709631632794!5m2!1sen!2sus"
+                                width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="bg-white shadow rounded p-4">
+                            <form>
+                                <div class="mb-3">
+                                    <input type="text" class="form-control" placeholder="Full Name">
+                                </div>
+                                <div class="mb-3">
+                                    <input type="email" class="form-control" placeholder="Email Address">
+                                </div>
+                                <div class="mb-3">
+                                    <input type="text" class="form-control" placeholder="Subject">
+                                </div>
+                                <div class="mb-3">
+                                    <textarea class="form-control" rows="4" placeholder="Message"></textarea>
+                                </div>
+                                <button type="submit"
+                                    class="btn btn-dark w-100 rounded-pill d-flex justify-content-center align-items-center">
+                                    <i class="bi bi-send-fill text-danger me-2"></i> Send Message
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="row justify-content-start text-center mt-5 g-4">
+                    <div class="col-md-3">
+                        <div class="bg-white shadow-sm rounded p-4">
+                            <i class="bi bi-telephone text-danger fs-3 mb-2"></i>
+                            <h6 class="fw-bold mb-0">010-020-0340</h6>
+                            <small class="text-muted">Phone Number</small>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="bg-white shadow-sm rounded p-4">
+                            <i class="bi bi-envelope text-danger fs-3 mb-2"></i>
+                            <h6 class="fw-bold mb-0">info@villa.co</h6>
+                            <small class="text-muted">Business Email</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+</body>
+
+</html>
